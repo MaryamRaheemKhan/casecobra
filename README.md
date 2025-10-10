@@ -30,6 +30,61 @@ To get started with this project, run
 
 and copy the .env.example variables into a separate .env file, fill them out & and that's all you need to get started!
 
+npm install
+# or
+yarn install
+
+cp .env.example .env
+
+# Fill in the credentials
+
+# .env
+
+DATABASE_URL=your_postgres_connection_url
+
+STRIPE_SECRET_KEY=your_stripe_secret_key
+
+STRIPE_WEBHOOK_SECRET=your_stripe_webhook_secret
+
+KINDE_CLIENT_ID=your_kinde_client_id
+
+KINDE_CLIENT_SECRET=your_kinde_client_secret
+
+KINDE_ISSUER_URL=your_kinde_domain
+
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
+
+
+# Run database migrations
+npx prisma migrate dev
+
+# Start the development server
+npm run dev
+
+# Project Structure
+
+casecobra/
+├── app/                # Next.js App Router routes & layouts
+
+├── components/         # Reusable UI components
+
+├── lib/                # Utility functions & helpers
+
+├── prisma/             # Prisma schema & migrations
+
+├── public/             # Static assets (images, icons, etc.)
+
+├── styles/             # Tailwind CSS setup & globals
+
+└── types/              # Global TypeScript types
+
+# Webhooks (Stripe)
+This project uses Stripe webhooks to handle payment confirmations.
+
+To test locally, use the Stripe CLI:
+
+stripe listen --forward-to localhost:3000/api/webhooks/stripe
+
 
 ## Acknowledgements
 
