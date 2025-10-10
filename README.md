@@ -19,16 +19,29 @@ Built with the Next.js 14 App Router, Postgres, TypeScript, Tailwind & Kinde Aut
 - ✅ Apple-inspired configuration design
 - ⌨️ 100% written in TypeScript
 - 🎁 ...much more
+## 🧱 Tech Stack
 
-## Getting started
+| Layer | Technologies |
+|-------|---------------|
+| **Frontend** | Next.js 14 (App Router), TypeScript, Tailwind CSS, shadcn/ui |
+| **Backend** | Next.js API Routes, Prisma ORM |
+| **Database** | PostgreSQL |
+| **Authentication** | [Kinde Auth](https://kinde.com) |
+| **Payments** | [Stripe](https://stripe.com) (with webhook integration) |
+| **Deployment** | Vercel / Docker (optional) |
+| **Email Service** | Automated transactional emails |
 
-To get started with this project, run
+---
+## ⚙️ Getting Started
+
+### 1️⃣ Clone the repository
 
 ```bash
-  git clone https://github.com/joschan21/casecobra.git
+git clone https://github.com/yourusername/casecobra.git
+cd casecobra
 ```
 
-and copy the .env.example variables into a separate .env file, fill them out & and that's all you need to get started!
+# Install Dependencies
 
 npm install
 # or
